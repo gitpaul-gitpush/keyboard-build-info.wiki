@@ -1,3 +1,4 @@
+## Specs
 * Base - [GMMK PRO barebones](https://ecommerce.datablitz.com.ph/products/glorious-gmmk-pro-gaming-keyboard-white-ice?variant=40038623019167) (datablitz link)
   * Stabilizers - GOAT stabilizer
     * Lube used 
